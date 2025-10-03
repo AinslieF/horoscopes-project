@@ -1,0 +1,77 @@
+body {
+	font-family: Arial;
+	background: #ffffff;
+	text-align: left;
+	padding: 30px;
+	color: #000000;
+}
+
+h1 {
+	margin-bottom: 30px;
+}
+
+#horoscope-form {
+	background-color: #ffffff;
+	padding: 2rem;
+	border-radius: 12px;
+	border: 1px solid #cccccc;
+	width: 70%;
+	margin: auto;
+}
+
+select,
+button {
+	padding: 10px;
+	margin-top: 15px;
+	width: 80%;
+	border-radius: 8px;
+	border: 1px solid #cccccc;
+	font-size: 16px;
+}
+
+button {
+	background-color: #517aa1;
+	color: #ffffff;
+	cursor: pointer;
+	border: none;
+	padding: 0.8rem 1rem;
+	font-size: 1.2rem;
+	border-radius: 5px;
+	width: auto;
+	display: block;
+	margin-top: 20px;
+}
+
+button:hover {
+	background-color: #6ac5fe;
+}
+
+#result {
+	background: #ffffff;
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	width: 100%;
+	margin: 20px auto;
+	display: none;
+}
+
+#result-icon {
+	width: 100px;
+	height: 95px;
+	margin-bottom: 10px;
+}
+
+#result-sign {
+	font-size: 18px;
+	margin-bottom: 10px;
+}
+
+#result-dates {
+	font-size: 18px;
+	margin-bottom: 15px;
+}
+
+#result-text {
+	font-size: 18px;
+}
